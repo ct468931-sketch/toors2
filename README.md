@@ -1,4 +1,4 @@
-![首页大图：莫奈《撑阳伞的女人》](C:/phpstudy_pro/gallery/assets/img/woman-with-a-parasol.jpg)
+
 
 ---
 
@@ -148,34 +148,5 @@
 
 ---
 
-## 十、配图欣赏
-
-以下为项目收录的部分代表画作（本地图片位于 `assets/img/`，另附缩略图 `assets/img/thumb/`）：
-
-| 画派 | 作品 | 画家 |
-|---|---|---|
-| 文艺复兴 | 《蒙娜丽莎》 | 达·芬奇 |
-| 巴洛克 | 《戴珍珠耳环的少女》 | 维米尔 |
-| 浪漫主义 | 《自由引导人民》 | 德拉克罗瓦 |
-| 印象派 | 《日出·印象》 | 莫奈 |
-| 后印象派 | 《星月夜》 | 梵高 |
-| 表现主义 | 《呐喊》 | 蒙克 |
-| 表现主义 | 《吻》 | 克里姆特 |
-
-![《蒙娜丽莎》—— 达·芬奇](C:/phpstudy_pro/gallery/assets/img/mona-lisa.jpg)
-
-![《戴珍珠耳环的少女》—— 维米尔](C:/phpstudy_pro/gallery/assets/img/girl-with-a-pearl-earring.jpg)
-
-![《自由引导人民》—— 德拉克罗瓦](C:/phpstudy_pro/gallery/assets/img/liberty-leading-the-people.jpg)
-
-![《日出·印象》—— 莫奈](C:/phpstudy_pro/gallery/assets/img/impression-sunrise.jpg)
-
-![《星月夜》—— 梵高](C:/phpstudy_pro/gallery/assets/img/starry-night.jpg)
-
-![《呐喊》—— 蒙克](C:/phpstudy_pro/gallery/assets/img/the-scream.jpg)
-
-![《吻》—— 克里姆特](C:/phpstudy_pro/gallery/assets/img/the-kiss.jpg)
-
-> 图片均来自维基共享资源（Wikimedia Commons），所收录画作已进入公有领域。本项目为学习示例项目。
 
 
