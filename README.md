@@ -1,3 +1,7 @@
+![首页大图：莫奈《撑阳伞的女人》](C:/phpstudy_pro/gallery/assets/img/woman-with-a-parasol.jpg)
+
+---
+
 ## 一、项目概述
 
 **光影画廊（Galerie Lumière）** 是一个面向美术爱好者的名画展示与鉴赏网站。它沿着美术史的时间线，系统梳理了西方及日本绘画史上 **12 个重要画派**，收录 **59 位画家** 与 **88 幅传世名作**，并为每一幅作品撰写了创作背景、材质、尺寸与收藏地等资料，让用户在欣赏画作的同时了解它背后的故事。
@@ -143,5 +147,35 @@
 数据库账号默认 `root / root`，库名 `art_gallery`，可在 `config.php` 中修改（也支持环境变量覆盖）。
 
 ---
+
+## 十、配图欣赏
+
+以下为项目收录的部分代表画作（本地图片位于 `assets/img/`，另附缩略图 `assets/img/thumb/`）：
+
+| 画派 | 作品 | 画家 |
+|---|---|---|
+| 文艺复兴 | 《蒙娜丽莎》 | 达·芬奇 |
+| 巴洛克 | 《戴珍珠耳环的少女》 | 维米尔 |
+| 浪漫主义 | 《自由引导人民》 | 德拉克罗瓦 |
+| 印象派 | 《日出·印象》 | 莫奈 |
+| 后印象派 | 《星月夜》 | 梵高 |
+| 表现主义 | 《呐喊》 | 蒙克 |
+| 表现主义 | 《吻》 | 克里姆特 |
+
+![《蒙娜丽莎》—— 达·芬奇](C:/phpstudy_pro/gallery/assets/img/mona-lisa.jpg)
+
+![《戴珍珠耳环的少女》—— 维米尔](C:/phpstudy_pro/gallery/assets/img/girl-with-a-pearl-earring.jpg)
+
+![《自由引导人民》—— 德拉克罗瓦](C:/phpstudy_pro/gallery/assets/img/liberty-leading-the-people.jpg)
+
+![《日出·印象》—— 莫奈](C:/phpstudy_pro/gallery/assets/img/impression-sunrise.jpg)
+
+![《星月夜》—— 梵高](C:/phpstudy_pro/gallery/assets/img/starry-night.jpg)
+
+![《呐喊》—— 蒙克](C:/phpstudy_pro/gallery/assets/img/the-scream.jpg)
+
+![《吻》—— 克里姆特](C:/phpstudy_pro/gallery/assets/img/the-kiss.jpg)
+
+> 图片均来自维基共享资源（Wikimedia Commons），所收录画作已进入公有领域。本项目为学习示例项目。
 
 
